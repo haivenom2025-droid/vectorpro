@@ -1,0 +1,7 @@
+{
+  "name": "VectorAI Pro",
+  "description": "A high-performance bitmap-to-vector conversion tool powered by AI. Transform JPEG/PNG images into clean, scalable SVG graphics with smart optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
